@@ -1,7 +1,7 @@
 Welcome to the CSharp_8_Async_Streams_Demo wiki!
 
 
-# Article: https://www.infoq.com/articles/cs8-async-streams
+# Article: https://www.infoq.com/articles/Async-Streams
 
 
 To be able to test this feature, then you you have to build the roslyn branch:
